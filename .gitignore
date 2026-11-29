@@ -4,3 +4,4 @@ train.json
 __pycache__/
 .venv/
 .streamlit/secrets.toml
+week13/data/
